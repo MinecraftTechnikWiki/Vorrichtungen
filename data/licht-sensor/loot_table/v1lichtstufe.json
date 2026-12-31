@@ -2,378 +2,318 @@
   "pools": [
     {
       "rolls": 1,
-      "functions": [
-        {
-          "function": "minecraft:set_count",
-          "count": 0
-        }
-      ],
       "entries": [
         {
           "type": "minecraft:item",
           "name": "minecraft:stone",
-          "conditions": [
-            {
-              "condition": "minecraft:location_check",
-              "predicate": {
-                "light": {
-                  "light": 1
-                }
+          "condition": {
+            "type": "minecraft:location_check",
+            "predicate": {
+              "light": {
+                "light": 1
               }
             }
-          ]
+          }
         }
-      ]
+      ],
+      "modifier": {
+        "type": "minecraft:set_count",
+        "count": 0
+      }
     },
     {
-      "rolls": 2,
-      "functions": [
-        {
-          "function": "minecraft:set_count",
-          "count": 0
-        }
-      ],
+      "rolls": 1,
       "entries": [
         {
           "type": "minecraft:item",
           "name": "minecraft:stone",
-          "conditions": [
-            {
-              "condition": "minecraft:location_check",
-              "predicate": {
-                "light": {
-                  "light": 2
-                }
+          "condition": {
+            "type": "minecraft:location_check",
+            "predicate": {
+              "light": {
+                "light": 2
               }
             }
-          ]
+          }
         }
-      ]
+      ],
+      "modifier": {
+        "type": "minecraft:set_count",
+        "count": 0
+      }
     },
     {
-      "rolls": 3,
-      "functions": [
-        {
-          "function": "minecraft:set_count",
-          "count": 0
-        }
-      ],
+      "rolls": 1,
       "entries": [
         {
           "type": "minecraft:item",
           "name": "minecraft:stone",
-          "conditions": [
-            {
-              "condition": "minecraft:location_check",
-              "predicate": {
-                "light": {
-                  "light": 3
-                }
+          "condition": {
+            "type": "minecraft:location_check",
+            "predicate": {
+              "light": {
+                "light": 3
               }
             }
-          ]
+          }
         }
-      ]
+      ],
+      "modifier": {
+        "type": "minecraft:set_count",
+        "count": 0
+      }
     },
     {
-      "rolls": 4,
-      "functions": [
-        {
-          "function": "minecraft:set_count",
-          "count": 0
-        }
-      ],
+      "rolls": 1,
       "entries": [
         {
           "type": "minecraft:item",
           "name": "minecraft:stone",
-          "conditions": [
-            {
-              "condition": "minecraft:location_check",
-              "predicate": {
-                "light": {
-                  "light": 4
-                }
+          "condition": {
+            "type": "minecraft:location_check",
+            "predicate": {
+              "light": {
+                "light": 4
               }
             }
-          ]
+          }
         }
-      ]
+      ],
+      "modifier": {
+        "type": "minecraft:set_count",
+        "count": 0
+      }
     },
     {
-      "rolls": 5,
-      "functions": [
-        {
-          "function": "minecraft:set_count",
-          "count": 0
-        }
-      ],
+      "rolls": 1,
       "entries": [
         {
           "type": "minecraft:item",
           "name": "minecraft:stone",
-          "conditions": [
-            {
-              "condition": "minecraft:location_check",
-              "predicate": {
-                "light": {
-                  "light": 5
-                }
+          "condition": {
+            "type": "minecraft:location_check",
+            "predicate": {
+              "light": {
+                "light": 5
               }
             }
-          ]
+          }
         }
-      ]
+      ],
+      "modifier": {
+        "type": "minecraft:set_count",
+        "count": 0
+      }
     },
     {
-      "rolls": 6,
-      "functions": [
-        {
-          "function": "minecraft:set_count",
-          "count": 0
-        }
-      ],
+      "rolls": 1,
       "entries": [
         {
           "type": "minecraft:item",
           "name": "minecraft:stone",
-          "conditions": [
-            {
-              "condition": "minecraft:location_check",
-              "predicate": {
-                "light": {
-                  "light": 6
-                }
+          "condition": {
+            "type": "minecraft:location_check",
+            "predicate": {
+              "light": {
+                "light": 6
               }
             }
-          ]
+          }
         }
-      ]
+      ],
+      "modifier": {
+        "type": "minecraft:set_count",
+        "count": 0
+      }
     },
     {
-      "rolls": 7,
-      "functions": [
-        {
-          "function": "minecraft:set_count",
-          "count": 0
-        }
-      ],
+      "rolls": 1,
       "entries": [
         {
           "type": "minecraft:item",
           "name": "minecraft:stone",
-          "conditions": [
-            {
-              "condition": "minecraft:location_check",
-              "predicate": {
-                "light": {
-                  "light": 7
-                }
+          "condition": {
+            "type": "minecraft:location_check",
+            "predicate": {
+              "light": {
+                "light": 7
               }
             }
-          ]
+          }
         }
-      ]
+      ],
+      "modifier": {
+        "type": "minecraft:set_count",
+        "count": 0
+      }
     },
     {
-      "rolls": 8,
-      "functions": [
-        {
-          "function": "minecraft:set_count",
-          "count": 0
-        }
-      ],
+      "rolls": 1,
       "entries": [
         {
           "type": "minecraft:item",
           "name": "minecraft:stone",
-          "conditions": [
-            {
-              "condition": "minecraft:location_check",
-              "predicate": {
-                "light": {
-                  "light": 8
-                }
+          "condition": {
+            "type": "minecraft:location_check",
+            "predicate": {
+              "light": {
+                "light": 8
               }
             }
-          ]
+          }
         }
-      ]
+      ],
+      "modifier": {
+        "type": "minecraft:set_count",
+        "count": 0
+      }
     },
     {
-      "rolls": 9,
-      "functions": [
-        {
-          "function": "minecraft:set_count",
-          "count": 0
-        }
-      ],
+      "rolls": 1,
       "entries": [
         {
           "type": "minecraft:item",
           "name": "minecraft:stone",
-          "conditions": [
-            {
-              "condition": "minecraft:location_check",
-              "predicate": {
-                "light": {
-                  "light": 9
-                }
+          "condition": {
+            "type": "minecraft:location_check",
+            "predicate": {
+              "light": {
+                "light": 9
               }
             }
-          ]
+          }
         }
-      ]
+      ],
+      "modifier": {
+        "type": "minecraft:set_count",
+        "count": 0
+      }
     },
     {
-      "rolls": 10,
-      "functions": [
-        {
-          "function": "minecraft:set_count",
-          "count": 0
-        }
-      ],
+      "rolls": 1,
       "entries": [
         {
           "type": "minecraft:item",
           "name": "minecraft:stone",
-          "conditions": [
-            {
-              "condition": "minecraft:location_check",
-              "predicate": {
-                "light": {
-                  "light": 10
-                }
+          "condition": {
+            "type": "minecraft:location_check",
+            "predicate": {
+              "light": {
+                "light": 10
               }
             }
-          ]
+          }
         }
-      ]
+      ],
+      "modifier": {
+        "type": "minecraft:set_count",
+        "count": 0
+      }
     },
     {
-      "rolls": 11,
-      "functions": [
-        {
-          "function": "minecraft:set_count",
-          "count": 0
-        }
-      ],
+      "rolls": 1,
       "entries": [
         {
           "type": "minecraft:item",
           "name": "minecraft:stone",
-          "conditions": [
-            {
-              "condition": "minecraft:location_check",
-              "predicate": {
-                "light": {
-                  "light": 11
-                }
+          "condition": {
+            "type": "minecraft:location_check",
+            "predicate": {
+              "light": {
+                "light": 11
               }
             }
-          ]
+          }
         }
-      ]
+      ],
+      "modifier": {
+        "type": "minecraft:set_count",
+        "count": 0
+      }
     },
     {
-      "rolls": 12,
-      "functions": [
-        {
-          "function": "minecraft:set_count",
-          "count": 0
-        }
-      ],
+      "rolls": 1,
       "entries": [
         {
           "type": "minecraft:item",
           "name": "minecraft:stone",
-          "conditions": [
-            {
-              "condition": "minecraft:location_check",
-              "predicate": {
-                "light": {
-                  "light": 12
-                }
+          "condition": {
+            "type": "minecraft:location_check",
+            "predicate": {
+              "light": {
+                "light": 12
               }
             }
-          ]
+          }
         }
-      ]
+      ],
+      "modifier": {
+        "type": "minecraft:set_count",
+        "count": 0
+      }
     },
     {
-      "rolls": 13,
-      "functions": [
-        {
-          "function": "minecraft:set_count",
-          "count": 0
-        }
-      ],
+      "rolls": 1,
       "entries": [
         {
           "type": "minecraft:item",
           "name": "minecraft:stone",
-          "conditions": [
-            {
-              "condition": "minecraft:location_check",
-              "predicate": {
-                "light": {
-                  "light": 13
-                }
+          "condition": {
+            "type": "minecraft:location_check",
+            "predicate": {
+              "light": {
+                "light": 13
               }
             }
-          ]
+          }
         }
-      ]
+      ],
+      "modifier": {
+        "type": "minecraft:set_count",
+        "count": 0
+      }
     },
     {
-      "rolls": 14,
-      "functions": [
-        {
-          "function": "minecraft:set_count",
-          "count": 0
-        }
-      ],
+      "rolls": 1,
       "entries": [
         {
           "type": "minecraft:item",
           "name": "minecraft:stone",
-          "conditions": [
-            {
-              "condition": "minecraft:location_check",
-              "predicate": {
-                "light": {
-                  "light": 14
-                }
+          "condition": {
+            "type": "minecraft:location_check",
+            "predicate": {
+              "light": {
+                "light": 14
               }
             }
-          ]
+          }
         }
-      ]
+      ],
+      "modifier": {
+        "type": "minecraft:set_count",
+        "count": 0
+      }
     },
     {
-      "rolls": 15,
-      "functions": [
-        {
-          "function": "minecraft:set_count",
-          "count": 0
-        }
-      ],
+      "rolls": 1,
       "entries": [
         {
           "type": "minecraft:item",
           "name": "minecraft:stone",
-          "conditions": [
-            {
-              "condition": "minecraft:location_check",
-              "predicate": {
-                "light": {
-                  "light": 15
-                }
+          "condition": {
+            "type": "minecraft:location_check",
+            "predicate": {
+              "light": {
+                "light": 15
               }
             }
-          ]
+          }
         }
-      ]
+      ],
+      "modifier": {
+        "type": "minecraft:set_count",
+        "count": 0
+      }
     }
   ]
 }

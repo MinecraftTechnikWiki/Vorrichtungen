@@ -3,14 +3,12 @@
     "Biom": {
       "trigger": "minecraft:location",
       "conditions": {
-        "player": [
-          {
-            "condition": "minecraft:location_check",
-            "predicate": {
-              "biomes": "minecraft:the_void"
-            }
+        "player": {
+          "type": "location_check",
+          "predicate": {
+            "biomes": "minecraft:the_void"
           }
-        ]
+        }
       }
     }
   }

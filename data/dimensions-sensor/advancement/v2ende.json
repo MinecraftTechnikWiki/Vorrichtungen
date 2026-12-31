@@ -1,16 +1,14 @@
 {
   "criteria": {
-    "requirement": {
+    "Dimension": {
       "trigger": "minecraft:location",
       "conditions": {
-        "player": [
-          {
-            "condition": "minecraft:location_check",
-            "predicate": {
-              "dimension": "minecraft:the_end"
-            }
+        "player": {
+          "type": "minecraft:location_check",
+          "predicate": {
+            "dimension": "minecraft:the_end"
           }
-        ]
+        }
       }
     }
   }
